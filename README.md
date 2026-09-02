@@ -2,12 +2,7 @@
 
 > Stay updated with the latest trending stories, explore your favorite topics, and discover news that matters – all in one place.  
 
----
 
-## 🌐 Live Access
-- 🎥 [Tutorial Video](https://youtu.be/HHYqpHwGDgQ)  
-
----
 
 ## 🔎 Why InNews?
 InNews is a **Streamlit-based web app** that delivers real-time, summarized news articles with a clean, user-friendly interface.  
